@@ -1,14 +1,34 @@
 body{
     background-color: #000838;
+    margin: 0%;
 }
 #hph1{
-    font-size: 50px; 
+    font-size: 70px; 
+    color: #D6B77A;
+    margin: 40px;
+    margin-bottom: 15px;
+}
+h4{
+    margin: 40px;
+    margin-top: 0px;
+    font-size: 25px;
+    color: #A8B8C8;
+}
+.container{
+    position: relative;
     color: white;
 }
-
+.text{
+    position: absolute;
+    top: 300px;
+}
 .img1{
-    width:60%;
-    height:700%;
+    margin: 0%;
+    padding: 0%;
+    display: block;
+    width: 100%;
+    height: 100%;
+  
 }
 #buttons{
     background-color: #333333; 
