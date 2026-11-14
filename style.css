@@ -1,0 +1,68 @@
+body{
+    background-color: #000838;
+}
+#hph1{
+    font-size: 50px; 
+    color: white;
+}
+
+.img1{
+    width:60%;
+    height:700%;
+}
+#buttons{
+    background-color: #333333; 
+    width:300px; 
+    height: 100px; 
+    font-size: 30px; 
+    color: aqua;
+    border-radius: 20px;
+}
+#hr{
+    color: white;
+}
+.img2{
+    width:50%;
+    height:860px;
+    margin:20px;
+}
+#h3{
+    font-size: 30px; 
+    color: white;
+}
+.img3{
+    height:300px;
+}
+.inp{
+    width: 200px;
+    height: 50px;
+    font-size: 20px; 
+    padding: 10px;
+}
+#form{
+    width: 500px; 
+    height: 300px; 
+    margin: auto; 
+    text-align: center;
+    color: white;
+}
+#sbutton{
+    text-align: center;
+    position: relative;
+
+    top: 100px;
+}
+#hph3{
+    font-size: 50px; 
+    text-align: center; 
+    color: white;
+}
+#test{
+    font-size: 40px; 
+    text-align: center; 
+    color: white;
+}
+#hph2{
+    font-size: 50px; 
+    color: white;
+}
