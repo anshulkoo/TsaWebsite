@@ -121,21 +121,32 @@ h4{
     color: white;
 }
 nav {
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-    position: fixed;
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    background-color: black;
-    padding: 15px 0;
-    z-index: 1000;
+
+    display: flex;
+    gap: 40px;
+    align-items: center;
+
+    padding: 30px 60px;
+    box-sizing: border-box;
+
+    background: transparent;
+    z-index: 100;
+
 }
 a {
-    color: white;
-    font-size: 20px;
+    color: #A8B8C8;
+    font-size: 27px;
     text-decoration: none;
-    font-family: 'Archivo Narrow', sans-serif;
     text-transform: uppercase;
+}
+#logo{
+    color: #D6B77A;
+    font-size: 30px;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin: 5px left;
 }
