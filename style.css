@@ -166,3 +166,28 @@ a {
 
     z-index: -1;
 }
+#hph5{
+    font-size: 100px;
+    padding: 240px 40px;
+    text-align: center;
+    color: #d3fffd;
+    text-transform: uppercase;
+}
+.why_asteroid_mining {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    height: 300px;
+    padding: 20px;
+}
+
+.img4 {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.body_text {
+    flex: 1;
+    color: white;
+}
