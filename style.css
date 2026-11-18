@@ -197,23 +197,18 @@ h5 {
     color: white;
     text-transform: uppercase;
 }
-/* Navigation */
 nav {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-
     display: flex;
     gap: 45px;
     align-items: center;
-
     padding: 30px 60px;
     box-sizing: border-box;
-
-    background: transparent;
-    z-index: 100;
-
+    background: black;
+    z-index: 1000;
 }
 
 a {
