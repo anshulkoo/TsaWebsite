@@ -14,6 +14,12 @@ h2{
     margin: 40px;
     margin-bottom: 15px;
 }
+h6{
+    font-size: 25px; 
+    color: #372c18;
+    margin: 40px;
+    margin-top: 0px;
+}
 h4{
     margin: 40px;
     margin-top: 0px;
@@ -120,6 +126,13 @@ h4{
     font-size: 50px; 
     color: white;
 }
+
+h5{
+    font-size: 40px; 
+    color: white;
+    font-family: 'Archivo Narrow', sans-serif;
+    text-transform: uppercase;
+}
 nav {
     position: absolute;
     top: 0;
@@ -143,6 +156,7 @@ a {
     text-decoration: none;
     text-transform: uppercase;
 }
+
 #logo{
     color: #D6B77A;
     font-size: 30px;
@@ -150,3 +164,50 @@ a {
     text-transform: uppercase;
     margin: 5px left;
 }
+
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.video-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.6);
+
+    z-index: -1;
+}
+#hph5{
+    font-size: 100px;
+    padding: 240px 40px;
+    text-align: center;
+    color: #d3fffd;
+    text-transform: uppercase;
+}
+.why_asteroid_mining {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    height: 300px;
+    padding: 20px;
+}
+
+.img4 {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.body_text {
+    flex: 1;
+    color: white;
+}
+
