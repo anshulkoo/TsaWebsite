@@ -21,7 +21,7 @@ h2 {
 
 h6 {
     font-size: 25px;
-    color: #372c18;
+    color: #A8B8C8;
     margin: 40px;
     margin-top: 0;
 }
@@ -110,6 +110,7 @@ h5 {
 #h3 {
     font-size: 30px;
     color: white;
+    margin: 20px;
 }
 
 .body_text {
@@ -132,6 +133,20 @@ h5 {
     color: #f0f0f0;
     border-color: #002a80;
 }
+#mbutton {
+    background-color: #002f8e;
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+    color: white;
+    border-radius: 20px;
+
+    position: absolute;
+    left: 80px;
+    top: 2150px;
+}
+
+
 
 #hr {
     color: white;
@@ -205,10 +220,11 @@ nav {
     display: flex;
     gap: 45px;
     align-items: center;
-    padding: 30px 60px;
+    padding: 15px 60px;
     box-sizing: border-box;
-    background: black;
+    background: transparent;
     z-index: 1000;
+    backdrop-filter: blur(2px);
 }
 
 a {
@@ -313,4 +329,30 @@ a {
         font-size: 13px;
     }
 }
+.our_asteroid{
+    grid-area: 1/1;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.learn_about_our_asteroid{
+    position: absolute;
+    top: 2500px;
+    margin: 30px;
+    padding: 20px;
+    width: 600px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+#pbutton{
+    background-color: #002f8e;
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+    color: white;
+    border-radius: 20px;
 
+    position: absolute;
+    left: 50px;
+    top: 350px;
+}
