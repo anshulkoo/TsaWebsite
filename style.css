@@ -95,7 +95,7 @@ h5 {
 
 .img4 {
     width: 400px;
-    height: 300px;
+    height: 570px;
     object-fit: cover;
     border-radius: 12px;
 }
@@ -134,7 +134,7 @@ h5 {
     border-color: #002a80;
 }
 #mbutton {
-    background-color: #002f8e;
+    background: rgba(255, 255, 255, 0.05);
     width: 300px;
     height: 50px;
     font-size: 30px;
@@ -337,7 +337,7 @@ a {
 }
 .learn_about_our_asteroid{
     position: absolute;
-    top: 2500px;
+    top: 2350px;
     margin: 30px;
     padding: 20px;
     width: 600px;
@@ -345,7 +345,7 @@ a {
     z-index: 1;
 }
 #pbutton{
-    background-color: #002f8e;
+    background: rgba(255, 255, 255, 0.05);
     width: 300px;
     height: 50px;
     font-size: 30px;
@@ -355,4 +355,30 @@ a {
     position: absolute;
     left: 50px;
     top: 350px;
+}
+.info_cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+.info_card{
+    background: rgba(255, 255, 255, 0.05);
+    width: 250px;
+    height: 140px;
+    border: 1px solid #2D3748;
+    padding: 15px;
+    border-radius: 15px;
+}
+.label {
+    font-size: 25px;
+    margin: 0 0 5px 0;
+    color: #D6B77A;
+    text-align: center;
+}
+.info{
+    font-size: 20px;
+    color: #CBD5E1;
+}
+.info_card:hover{
+    box-shadow: 0 0 20px rgb(255, 255, 255);
 }
