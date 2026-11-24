@@ -338,6 +338,7 @@ a {
 .info {
     font-size: 20px;
     color: #CBD5E1;
+    padding: 10px;
 }
 @media (max-width: 700px) {
     .why_asteroid_mining {
