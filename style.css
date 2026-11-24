@@ -3,7 +3,6 @@ body {
     background-color: #000000;
     margin: 0;
 }
-
 #hph1 {
     font-size: 70px;
     color: #D6B77A;
@@ -18,19 +17,16 @@ h2 {
     margin: 40px;
     margin-bottom: 15px;
 }
-
-h6 {
-    font-size: 25px;
-    color: #A8B8C8;
-    margin: 40px;
-    margin-top: 0;
+#h3 {
+    font-size: 30px;
+    color: white;
+    margin: 20px;
 }
-
-h4 {
-    margin: 40px;
-    margin-top: 0;
+h6, h4 {
     font-size: 25px;
     color: #A8B8C8;
+    margin: 40px;
+    margin-top: 0;
 }
 
 h5 {
@@ -40,7 +36,6 @@ h5 {
     text-transform: uppercase;
     margin: 40px;
 }
-
 .title {
     position: relative;
     color: white;
@@ -51,30 +46,48 @@ h5 {
     top: 350px;
 }
 
-.intro_mining {
+.body_text {
+    flex: 1;
+    color: white;
+    font-size: 25px;
+}
+.intro_mining, .asteroid_section {
     display: grid;
     grid-template-columns: 1fr;
+}
+
+.mining_bg, .our_asteroid {
+    grid-area: 1 / 1;
     width: 100%;
+    display: block;
+    object-fit: cover;
 }
 
 .mining_bg {
-    grid-area: 1/1;
-    width: 100%;
     height: auto;
-    display: block;
 }
 
-.mining_text {
-    grid-area: 1/1;
-    align-self: end;
+.our_asteroid {
+    height: 600px;
+}
+
+.mining_text, .learn_about_our_asteroid {
+    grid-area: 1 / 1;
     justify-self: start;
-    margin: 30px;
     padding: 20px;
     width: 600px;
     box-sizing: border-box;
     z-index: 1;
+    margin: 30px;
 }
 
+.mining_text {
+    align-self: end;
+}
+
+.learn_about_our_asteroid {
+    align-self: center;
+}
 .img1 {
     margin: 0;
     padding: 0;
@@ -87,6 +100,7 @@ h5 {
     width: 50%;
     height: 860px;
     margin: 20px;
+    object-fit: cover;
 }
 
 .img3 {
@@ -96,36 +110,15 @@ h5 {
 .img4 {
     width: 400px;
     height: 570px;
+}
+
+.img4, .medimg {
     object-fit: cover;
     border-radius: 12px;
 }
-
 
 .medimg {
     height: 500px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-
-#h3 {
-    font-size: 30px;
-    color: white;
-    margin: 20px;
-}
-
-.body_text {
-    flex: 1;
-    color: white;
-    font-size: 25px;
-}
-
-#buttons {
-    background-color: #002f8e;
-    width: 300px;
-    height: 100px;
-    font-size: 30px;
-    color: white;
-    border-radius: 20px;
 }
 
 #buttons:hover {
@@ -133,25 +126,17 @@ h5 {
     color: #f0f0f0;
     border-color: #002a80;
 }
-#mbutton {
+
+#buttons{
     background: rgba(255, 255, 255, 0.05);
     width: 300px;
     height: 50px;
     font-size: 30px;
     color: white;
     border-radius: 20px;
-
-    position: absolute;
-    left: 80px;
-    top: 2150px;
+    position: static;
+    margin-left: 40px;
 }
-
-
-
-#hr {
-    color: white;
-}
-
 .inp {
     width: 200px;
     height: 50px;
@@ -172,48 +157,8 @@ h5 {
     position: relative;
     top: 100px;
 }
-
-#hph3 {
-    font-size: 50px;
-    text-align: center;
-    color: white;
-}
-
-#test {
-    font-size: 40px;
-    text-align: center;
-    color: white;
-}
-
-#hph2 {
-    font-size: 50px;
-    color: white;
-}
-
-#hph5 {
-    font-size: 100px;
-    padding-bottom: 250px;
-    text-align: center;
-    color: #d3fffd;
-    text-transform: uppercase;
-}
-#hph7 {
-    padding-bottom: 240px;
-    font-size: 100px;
-    padding-top: 240px;
-    text-align: center;
-    color: #d3fffd;
-    text-transform: uppercase;
-}
-#hph6 {
-    font-size: 30px;
-    padding-top: 220px;
-    text-align: center;
-    color: white;
-    text-transform: uppercase;
-}
 nav {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -234,10 +179,9 @@ a {
     font-weight: bold;
     text-decoration: none;
     text-transform: uppercase;
-    
 }
 
-#logo{
+#logo {
     color: #D6B77A;
     font-size: 26px;
     text-decoration: none;
@@ -246,27 +190,23 @@ a {
     font-family: 'Barlow';
     font-weight: bold;
 }
-
-.bg-video {
+.bg-video, .video-overlay {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
+}
+
+.bg-video {
     object-fit: cover;
     z-index: -1;
 }
 
 .video-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
     background-color: rgba(0, 0, 0, 0.6);
     z-index: -1;
 }
-
 .title-section {
     position: relative;
     height: 100vh;
@@ -307,9 +247,61 @@ a {
 .asteroid-facts li {
     margin-bottom: 10px;
 }
+.info_cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.info_card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    width: 250px;
+    height: 140px;
+    border: 1px solid #2D3748;
+    padding: 15px;
+    border-radius: 15px;
+    perspective: 1000px;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+    box-sizing: border-box;
+}
+
+.card-front, .card-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+}
+
+.info_card:hover {
+    box-shadow: 0 0 20px rgb(255, 255, 255);
+    transform: rotateY(180deg);
+}
+
+.label {
+    font-size: 25px;
+    margin: 0 0 5px 0;
+    color: #D6B77A;
+    text-align: center;
+}
+
+.info {
+    font-size: 20px;
+    color: #CBD5E1;
+}
 @media (max-width: 700px) {
     .why_asteroid_mining {
-        display: flex;
         flex-direction: column;
         align-items: stretch;
         gap: 20px;
@@ -328,73 +320,4 @@ a {
     a {
         font-size: 13px;
     }
-}
-.our_asteroid{
-    grid-area: 1/1;
-    width: 100%;
-    height: auto;
-    display: block;
-}
-.learn_about_our_asteroid{
-    position: absolute;
-    top: 2350px;
-    margin: 30px;
-    padding: 20px;
-    width: 600px;
-    box-sizing: border-box;
-    z-index: 1;
-}
-#pbutton{
-    background: rgba(255, 255, 255, 0.05);
-    width: 300px;
-    height: 50px;
-    font-size: 30px;
-    color: white;
-    border-radius: 20px;
-
-    position: absolute;
-    left: 50px;
-    top: 350px;
-}
-.info_cards{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-}
-.info_card{
-    background: rgba(255, 255, 255, 0.05);
-    width: 250px;
-    height: 140px;
-    border: 1px solid #2D3748;
-    padding: 15px;
-    border-radius: 15px;
-    perspective: 1000px;
-    transition: transform 1s;
-    transform-style: preserve-3d;
-    
-}
-.info_card:hover .info_card {
-  transform: rotateY(180deg);
-}
-
-.label {
-    font-size: 25px;
-    margin: 0 0 5px 0;
-    color: #D6B77A;
-    text-align: center;
-}
-.card_front .card_back{
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    -webkit-backface-visibility: hidden; 
-    backface-visibility: hidden;
-
-}
-.info{
-    font-size: 20px;
-    color: #CBD5E1;
-}
-.info_card:hover{
-    box-shadow: 0 0 20px rgb(255, 255, 255);
 }
