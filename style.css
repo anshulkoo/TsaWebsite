@@ -174,9 +174,9 @@ nav {
     align-items: center;
     padding: 15px 60px;
     box-sizing: border-box;
-    background: rgba(8, 8, 10, 0.85);
+    background: transparent;
     z-index: 1000;
-    backdrop-filter: blur(3px);
+    backdrop-filter: blur(7px);
 }
 
 a {
@@ -260,7 +260,7 @@ a {
     padding: 15px;
     border-radius: 15px;
     perspective: 1000px;
-    transition: transform 1s;
+    transition: transform 1.43s;
     transform-style: preserve-3d;
     box-sizing: border-box;
     vertical-align: top;
@@ -326,4 +326,7 @@ a {
     a {
         font-size: 13px;
     }
+}
+.navtxt:hover{
+    color: #d3fffd;
 }
