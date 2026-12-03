@@ -64,6 +64,7 @@ h5 {
     flex: 1;
     color: white;
     font-size: 25px;
+    margin: 35px;
 }
 .link_page {
     display: grid;
@@ -115,6 +116,7 @@ h5 {
 .img4 {
     width: 400px;
     height: 570px;
+    margin: 40px;
 }
 
 .img4, .medimg {
@@ -236,7 +238,6 @@ a {
     align-items: flex-start;
     gap: 50px;
     min-height: 300px;
-    padding: 20px;
 }
 
 .asteroid-facts {
