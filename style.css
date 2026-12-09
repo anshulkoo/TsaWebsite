@@ -331,3 +331,7 @@ a {
 .navtxt:hover{
     color: #d3fffd;
 }
+.log{
+    position: absolute;
+    top: 500px;
+}
